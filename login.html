@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in | Songs</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="auth.js"></script>
+</head>
+<body>
+  <main class="account">
+
+    <h1>Log in</h1>
+    <form id="login" method="post">
+      <label for="username">Username</label>
+      <input id="username" name="username" autocomplete="username" maxlength="50" required>
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" required>
+      <p id="message" role="status"></p>
+      <button>Log in</button>
+    </form>
+    <a href="register.html">Create an account</a>
+  </main>
+</body>
+</html>

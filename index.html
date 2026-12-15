@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Songs</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <p id="loading" role="status">Checking your session…</p>
+  <main hidden>
+    <header><h1>Songs</h1><button id="logout">Log out</button></header>
+    <p id="identity"></p>
+
+    <form id="song-form">
+      <div><label for="title">Title</label><input id="title" name="title" required></div>
+      <div><label for="artist">Artist</label><input id="artist" name="artist"></div>
+      <div><label for="popularity">Popularity</label><input id="popularity" name="popularity" type="number" min="1" max="10"></div>
+      <div><label for="releaseDate">Release date</label><input id="releaseDate" name="releaseDate" type="date"></div>
+      <div><label for="genre">Genres (comma-separated)</label><input id="genre" name="genre"></div>
+      <button id="save" type="submit" disabled>Add song</button>
+      <button id="cancel" type="button" hidden>Cancel edit</button>
+    </form>
+    <p id="status" role="status"></p>
+    <ul id="songs"></ul>
+  </main>
+</body>
+</html>
